@@ -1,0 +1,12 @@
+controls:
+  hsm_required: true
+
+vulnerable_libraries:
+  openssl:
+    "OpenSSL 1.0.2":
+      cve: "CVE-2016-2108"
+      severity: "CRITICAL"
+  pyopenssl:
+    "19.0.0":
+      cve: "CVE-2023-0286"
+      severity: "HIGH"

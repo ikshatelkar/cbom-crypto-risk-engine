@@ -1,0 +1,48 @@
+{
+  "service": {
+    "name": "payments-api",
+    "environment": "prod",
+    "owner": "security@company.com",
+    "data_sensitivity": "high",
+    "criticality": "high"
+  },
+  "endpoints": [
+    {
+      "uri": "https://payments.example.com/v1",
+      "is_public": true,
+      "protocols": [
+        {
+          "tls_version": "TLS1.0",
+          "cipher_suite": "ECDHE-RSA-AES256-GCM-SHA384"
+        }
+      ]
+    }
+  ],
+  "libraries": [
+    {
+      "name": "openssl",
+      "version": "1.0.2"
+    }
+  ],
+  "algorithms": [
+    {
+      "name": "rsa",
+      "type": "asymmetric",
+      "purpose": "key_exchange"
+    },
+    {
+      "name": "sha256",
+      "type": "hash",
+      "purpose": "integrity"
+    }
+  ],
+  "keys_certs": [
+    {
+      "key_algorithm": "RSA",
+      "key_size": 1024,
+      "cert_expiry": "2026-04-10T00:00:00Z",
+      "issuer": "CN=Legacy CA",
+      "storage": "software"
+    }
+  ]
+}

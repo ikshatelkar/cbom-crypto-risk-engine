@@ -1,0 +1,10 @@
+services:
+  db:
+    ports:
+      - "55432:5432"
+  app:
+    ports:
+      - "18000:8000"
+  dashboard:
+    ports:
+      - "15173:5173"
